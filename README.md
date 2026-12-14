@@ -44,6 +44,8 @@ Java / Spring 기반 백엔드 개발. 공공 SI/SM 2년, 실서비스 단독 �
 
 ### Contributions
 
+<img src="./profile/stats.svg" alt="GitHub stats" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuhyunPark1831/JuhyunPark1831/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuhyunPark1831/JuhyunPark1831/output/github-snake.svg" />
