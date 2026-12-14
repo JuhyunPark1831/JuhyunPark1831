@@ -56,10 +56,4 @@ Java / Spring 기반 백엔드 개발. 공공 SI/SM 2년, 실서비스 단독 �
   <img alt="contribution snake" src="https://raw.githubusercontent.com/JuhyunPark1831/JuhyunPark1831/output/github-snake.svg" />
 </picture>
 
----
-
-### Education
-
-동국대학교 컴퓨터공학과 · 2027.08 졸업 예정
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:3b6ea5&height=100&section=footer" width="100%" />
