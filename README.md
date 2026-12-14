@@ -36,9 +36,9 @@ Java / Spring 기반 백엔드 개발. 공공 SI/SM 2년, 실서비스 단독 �
 
 | | |
 |---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring" height="40" /> &nbsp; Spring Boot · Security · Batch · JPA · QueryDSL |
-| **Data** | <img src="https://skillicons.dev/icons?i=mysql,redis" height="40" /> |
-| **Infra** | <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,githubactions" height="40" /> |
+| **Backend** | <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Batch-6DB33F?style=flat-square&logo=spring&logoColor=white" /> <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" /> <img src="https://img.shields.io/badge/QueryDSL-0769AD?style=flat-square" /> |
+| **Data** | <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" /> |
+| **Infra** | <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" /> |
 
 ---
 
