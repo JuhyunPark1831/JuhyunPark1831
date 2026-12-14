@@ -1,0 +1,43 @@
+## 박주현 · Backend Engineer
+
+Java / Spring 기반 백엔드 개발. 공공 SI/SM 2년, 실서비스 단독 운영.
+
+`epahs1831@gmail.com`
+
+---
+
+### Experience
+
+**공공 SI/SM 백엔드 개발** — 2년
+- 사회보장정보원 「희망이음」 기능 개선·고도화 및 하자보수
+- 화성산업진흥원 「소상공인 지원 플랫폼」 운영·유지보수 및 고도화
+- 사내 PMS(프로젝트 관리 시스템) 설계·개발·운영
+
+**gogijangin.com** — 외주 개발 및 운영
+- 프랜차이즈 브랜드 사이트 및 관리자 시스템 1인 개발
+- Linux 서버(Nginx · Spring Boot · MySQL) 직접 구축·운영, 일 평균 방문자 약 200명
+
+---
+
+### Projects
+
+| Project | Description | Role |
+|---|---|---|
+| [gogiJangin](https://github.com/JuhyunPark1831/gogiJangin) | 프랜차이즈 브랜드 사이트 · 가맹문의/리뷰/팝업 관리 | 1인 개발·배포·운영 |
+| [ClutchShot](https://github.com/ClutchShot-Org/clutchShot) | 농구 개인·팀 매칭 서비스 | 백엔드 주 개발 · JWT/Redis 인증, Spring Batch |
+| [PlanIt](https://github.com/PlanIt-Project/back-end) | 헬스장 PT·일정 관리 서비스 | 인증 · Spring Security, JWT, 소셜 로그인 |
+| review-bot *(in progress)* | LLM 기반 PR 코드리뷰 GitHub App | 설계·개발 |
+
+---
+
+### Skills
+
+- **Backend** Java, Spring Boot, Spring Security, Spring Batch, JPA, QueryDSL
+- **Data** MySQL, Redis
+- **Infra** AWS (EC2, RDS), Docker, Nginx, GitHub Actions
+
+---
+
+### Education
+
+동국대학교 컴퓨터공학과 · 2027.08 졸업 예정
