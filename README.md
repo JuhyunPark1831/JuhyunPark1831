@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:3b6ea5&height=180&section=header&text=Juhyun%20Park&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer&descAlignY=58&descSize=18" width="100%" />
+
 ## 박주현 · Backend Engineer
 
 Java / Spring 기반 백엔드 개발. 공공 SI/SM 2년, 실서비스 단독 운영.
@@ -32,12 +34,26 @@ Java / Spring 기반 백엔드 개발. 공공 SI/SM 2년, 실서비스 단독 �
 
 ### Skills
 
-- **Backend** Java, Spring Boot, Spring Security, Spring Batch, JPA, QueryDSL
-- **Data** MySQL, Redis
-- **Infra** AWS (EC2, RDS), Docker, Nginx, GitHub Actions
+| | |
+|---|---|
+| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring" height="40" /> &nbsp; Spring Boot · Security · Batch · JPA · QueryDSL |
+| **Data** | <img src="https://skillicons.dev/icons?i=mysql,redis" height="40" /> |
+| **Infra** | <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,githubactions" height="40" /> |
+
+---
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuhyunPark1831/JuhyunPark1831/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuhyunPark1831/JuhyunPark1831/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/JuhyunPark1831/JuhyunPark1831/output/github-snake.svg" />
+</picture>
 
 ---
 
 ### Education
 
 동국대학교 컴퓨터공학과 · 2027.08 졸업 예정
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:3b6ea5&height=100&section=footer" width="100%" />
